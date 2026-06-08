@@ -16,7 +16,13 @@ namespace AutomotrizRancaño1
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+
+            
+            Splash splash = new Splash();
+            splash.ShowDialog(); 
+            Form1 login = new Form1();
+            login.ShowDialog();
+            Application.Run();
         }
     }
 }

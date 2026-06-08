@@ -15,6 +15,27 @@ namespace AutomotrizRancaño1
         public Splash()
         {
             InitializeComponent();
+            this.StartPosition = FormStartPosition.CenterScreen;
+        }
+
+        private void pbSplash_Click(object sender, EventArgs e)
+        {
+            pbSplash.Minimum = 1;
+            pbSplash.Maximum = 100;
+            pbSplash.Step = 3;
+        }
+
+        private void tmrSplash_Tick(object sender, EventArgs e)
+        {
+            if (pbSplash.Value == pbSplash.Maximum)
+            {
+                pbSplash.Value = pbSplash.Minimum;
+            }
+            pbSplash.PerformStep();
+            if (pbSplash.Value == 100)
+            {
+                this.Close();
+            }
         }
     }
 }

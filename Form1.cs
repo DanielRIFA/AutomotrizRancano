@@ -15,13 +15,19 @@ namespace AutomotrizRancaño1
         public Form1()
         {
             InitializeComponent();
+            this.StartPosition = FormStartPosition.CenterScreen;
         }
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            Programa prog=new Programa();
-           // prog.MdiParent = this;
-            prog.Show();
+            Programa prog = new Programa();     
+            // prog.MdiParent = this;
+            prog.Show();               
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
