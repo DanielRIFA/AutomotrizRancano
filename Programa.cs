@@ -21,7 +21,20 @@ namespace AutomotrizRancaño1
             this.MinimumSize = new Size(1077, 612);
             imgBD.Visible=false;
             this.FormClosed += Programa_FormClosed;
-            
+            pnlForms.Visible=false;
+            pnlEliminarforms.Visible = false;
+            pnlElimOrd.Visible = false;
+            pnlElimClientes.Visible = false;
+            pnlElimVehiculos.Visible = false;
+            pnlElimRefacciones.Visible = false;
+            pnlActualizarForms.Visible = false;
+            pnlImprimirForms.Visible = false;
+
+
+
+
+
+
 
 
         }
@@ -58,7 +71,7 @@ namespace AutomotrizRancaño1
                 "--------\t-------------------\t-------------------\t--------------\t--------\r\n" +
                 "Toyota Corolla                                    ASD1234                                    Rosa Flores                                    Daño de fabrica\r\n" +
                 "Nissan Sentra                               HGFD4567                                    Carlos Medina                                    Choque fuerte\r\n--------\t-------------------" +
-                "\t-------------------\t--------------\t--------\r\n";
+                "\t-------------------\t--------------\t---------\r\n";
         }
 
         private void btnRefacciones_Click(object sender, EventArgs e)
@@ -75,6 +88,102 @@ namespace AutomotrizRancaño1
         {
             lblBD.Text = "";
             imgBD.Visible = true;
+        }
+
+        private void btnNuevo_Click(object sender, EventArgs e)
+        {
+            pnlForms.Visible = true;
+            pnlEliminarforms.Visible = false;
+            pnlElimOrd.Visible = false;
+            pnlElimClientes.Visible = false;
+            pnlElimVehiculos.Visible = false;
+            pnlElimRefacciones.Visible = false;
+            pnlImprimirForms.Visible = false;
+
+        }
+
+        private void btnEliminar_Click(object sender, EventArgs e)
+        {
+
+            pnlEliminarforms.Visible = true;
+            pnlForms.Visible = false;
+            pnlElimOrd.Visible = false;
+            pnlElimClientes.Visible = false;
+            pnlElimVehiculos.Visible = false;
+            pnlElimRefacciones.Visible = false;
+            pnlImprimirForms.Visible = false;
+
+
+        }
+
+        private void btnOrdElimForms_Click(object sender, EventArgs e)
+        {
+            pnlElimOrd.Visible = true;
+            pnlForms.Visible = false;
+            pnlElimClientes.Visible = false;
+            pnlElimVehiculos.Visible = false;
+            pnlElimRefacciones.Visible = false;
+            pnlImprimirForms.Visible = false;
+
+
+        }
+
+        private void btnClientesElimForms_Click(object sender, EventArgs e)
+        {
+            pnlElimClientes.Visible = true;
+            pnlForms.Visible = false;
+            pnlElimOrd.Visible = false;
+            pnlElimVehiculos.Visible = false;
+            pnlElimRefacciones.Visible = false;
+            pnlImprimirForms.Visible = false;
+
+        }
+
+        private void btnVehiElimForms_Click(object sender, EventArgs e)
+        {
+            pnlElimVehiculos.Visible = true;
+            pnlForms.Visible = false;
+            pnlElimOrd.Visible = false;
+            pnlElimClientes.Visible = false;
+            pnlElimRefacciones.Visible = false;
+            pnlImprimirForms.Visible = false;
+
+        }
+
+        private void btnRefaccElimForms_Click(object sender, EventArgs e)
+        {
+            pnlElimRefacciones.Visible = true;
+            pnlForms.Visible = false;
+            pnlElimOrd.Visible = false;
+            pnlElimClientes.Visible = false;
+            pnlElimVehiculos.Visible = false;
+            pnlImprimirForms.Visible = false;
+
+        }
+
+        private void btnActualizar_Click(object sender, EventArgs e)
+        {
+            pnlActualizarForms.Visible = true;
+            pnlForms.Visible = false;
+            pnlEliminarforms.Visible = false;
+            pnlElimOrd.Visible = false;
+            pnlElimClientes.Visible = false;
+            pnlElimVehiculos.Visible = false;
+            pnlElimRefacciones.Visible = false;
+            pnlImprimirForms.Visible = false;
+
+        }
+
+        private void btnExcel_Click(object sender, EventArgs e)
+        {
+            pnlImprimirForms.Visible = true;
+            pnlForms.Visible = false;
+            pnlEliminarforms.Visible = false;
+            pnlElimOrd.Visible = false;
+            pnlElimClientes.Visible = false;
+            pnlElimVehiculos.Visible = false;
+            pnlElimRefacciones.Visible = false;
+            pnlActualizarForms.Visible = false;
         }
     }
 }
